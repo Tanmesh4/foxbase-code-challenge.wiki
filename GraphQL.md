@@ -25,4 +25,22 @@ This will return data of specific requested id's. We need to pass a variable as 
 
 ## Mutation
 
+1. createNewColorChoice(input: CreateFormData!): colorChoice
+
+This mutation is to add the data of choices selected by the user.
+As the schema is typed by enum it will only allow choices to enter.
+
+![Screenshot 2023-06-30 at 1 43 04 AM](https://github.com/Tanmesh4/foxbase-code-challenge/assets/49235802/c2b51381-ffeb-4a40-961e-be621330f181)
+
+2. CreateDisplayProduct(input: CreateDisplayProduct!): DisplayProducts
+
+This mutation is to add new product to recommendation product database.
+
+![Screenshot 2023-06-30 at 1 45 29 AM](https://github.com/Tanmesh4/foxbase-code-challenge/assets/49235802/03424193-bccf-48cd-8373-f323e4a14e44)
+
+
+
+
+
+
 
